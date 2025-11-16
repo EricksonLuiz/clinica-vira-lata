@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.btn { @apply px-4 py-2 rounded bg-brand-green text-white hover:bg-green-700 transition; }
+.card { @apply bg-white rounded shadow p-4; }
