@@ -2,6 +2,10 @@
 
 Projeto simples para gerenciar agendamentos de uma clínica veterinária.
 
+https://github.com/user-attachments/assets/3fd6e7bd-bd60-4e13-9698-95d25d2a3b3f
+
+
+
 ## Como rodar
 
 Pré-requisitos:
@@ -57,4 +61,4 @@ Swagger: depois de subir o backend, estará rodando em `http://127.0.0.1:8000/ap
 - Usuário admin: `admin@clinica.test` / `admin123`
 - Serviços: Consulta (30m), Banho (60m), Vacinação (20m)
 - Pets: Rex (Canino), Mimi (Felino)
-- 1 agendamento amanhã 14:00 (Rex + Consulta)
+- Agendamentos
